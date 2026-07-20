@@ -1,0 +1,82 @@
+[
+  {
+    "submission_id": "SUB-1001",
+    "pdf": "data/submissions/SUB-1001.pdf",
+    "broker_name": "Meredith Alvarez",
+    "broker_email": "malvarez@brightlinebrokers.com",
+    "ground_truth": {
+      "insured_name": "Copperpot Bistro LLC",
+      "business_type": "restaurant",
+      "naics_code": "722511",
+      "annual_revenue": 1250000,
+      "employee_count": 22,
+      "state": "CT",
+      "coverage_requested": [
+        "general_liability",
+        "property"
+      ],
+      "property_value": 480000,
+      "prior_claims": 0
+    }
+  },
+  {
+    "submission_id": "SUB-1002",
+    "pdf": "data/submissions/SUB-1002.pdf",
+    "broker_name": "Devon Chu",
+    "broker_email": "dchu@keystone-insure.com",
+    "ground_truth": {
+      "insured_name": "Ridgeline Contracting Inc",
+      "business_type": "contractor",
+      "naics_code": "236220",
+      "annual_revenue": 4800000,
+      "employee_count": 41,
+      "state": "MA",
+      "coverage_requested": [
+        "general_liability",
+        "workers_comp"
+      ],
+      "property_value": 150000,
+      "prior_claims": 2
+    }
+  },
+  {
+    "submission_id": "SUB-1003",
+    "pdf": "data/submissions/SUB-1003.pdf",
+    "broker_name": "Priya Nair",
+    "broker_email": "pnair@atlasrisk.com",
+    "ground_truth": {
+      "insured_name": "Harbor Point Dental",
+      "business_type": "dental_office",
+      "naics_code": "621210",
+      "annual_revenue": 2100000,
+      "employee_count": 14,
+      "state": "NY",
+      "coverage_requested": [
+        "general_liability",
+        "property",
+        "professional_liability"
+      ],
+      "property_value": 320000,
+      "prior_claims": 1
+    }
+  },
+  {
+    "submission_id": "SUB-1004",
+    "pdf": "data/submissions/SUB-1004.pdf",
+    "broker_name": "Meredith Alvarez",
+    "broker_email": "malvarez@brightlinebrokers.com",
+    "ground_truth": {
+      "insured_name": "Vanguard Auto Detailing",
+      "business_type": "auto_service",
+      "naics_code": "811192",
+      "annual_revenue": 690000,
+      "employee_count": 8,
+      "state": "NJ",
+      "coverage_requested": [
+        "general_liability"
+      ],
+      "property_value": 95000,
+      "prior_claims": 0
+    }
+  }
+]

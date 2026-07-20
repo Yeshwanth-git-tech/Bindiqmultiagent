@@ -1,0 +1,23 @@
+# --- core (required, lightweight, runs the full offline demo) ---
+reportlab>=4.0
+pdfplumber>=0.11
+networkx>=3.0
+rank-bm25>=0.2.2
+
+# --- orchestration ---
+langgraph>=0.2
+
+# --- production adapters (optional; pipeline falls back if absent) ---
+# LLM
+anthropic>=0.40
+# Knowledge graph
+neo4j>=5.0
+# RAG (vector path)
+llama-index>=0.11
+llama-index-embeddings-huggingface>=0.3
+# Portal automation
+playwright>=1.40
+
+# --- cloud adapters (Aura + LlamaCloud) ---
+python-dotenv>=1.0
+llama-cloud-services>=0.1

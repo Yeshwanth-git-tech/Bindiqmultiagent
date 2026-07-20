@@ -1,0 +1,21 @@
+GENERAL UNDERWRITING RULES (ALL CARRIERS)
+
+BINDING AUTHORITY
+A submission may be bound automatically when: the risk falls within a carrier's
+stated appetite, the requested coverages are all offered by that carrier, prior
+claims do not exceed the carrier's stated tolerance, and the indicated premium is
+returned by the rating step. Otherwise the submission is referred to a human
+underwriter or declined.
+
+COVERAGE DEFINITIONS
+General liability (GL) covers third-party bodily injury and property damage.
+Commercial property covers the insured's building contents and equipment.
+Workers' compensation covers employee injury and is mandatory in most states for
+businesses with employees. Professional liability (E&O) covers negligence in
+professional services.
+
+MULTI-CARRIER PLACEMENT
+When no single carrier can write all requested coverages, the requested lines may be
+split across carriers. For example, a dental office needing property plus
+professional liability may place property with one carrier and professional
+liability with a specialist such as Beacon.
